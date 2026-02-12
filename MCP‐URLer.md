@@ -15,3 +15,8 @@ Brukernavn - MCP-URL
 Mistral:
 
 https://chat.mistral.ai/connections
+
+
+Sjekk oppskriftene:
+
+https://bekk-recipes-mcp.web.app/
