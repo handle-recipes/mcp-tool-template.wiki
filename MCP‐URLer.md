@@ -10,7 +10,7 @@ Brukernavn - MCP-URL
 - matildevf - https://recipes-group-matilde-502037431705.europe-west3.run.app/mcp
 - mathildefaanes - https://recipes-group-mathildefa-502037431705.europe-west3.run.app/mcp
 - Berrinj - https://recipes-group-marte-502037431705.europe-west3.run.app/mcp
-- Janniche - https://recipes-group-janniche-502037431705.europe-west3.run.app/mcp
+- Janniche - https://recipes-group-janniche-og-helle-502037431705.europe-west3.run.app/mcp
 - aya-saad - https://recipes-group-aya-502037431705.europe-west3.run.app/mcp
 - melissayan - https://recipes-group-melissa-502037431705.europe-west3.run.app/mcp
 - elrorvik - https://recipes-group-rebella-502037431705.europe-west3.run.app/mcp
