@@ -6,6 +6,7 @@ Brukernavn - MCP-URL
 - kesma - https://recipes-group-kes-502037431705.europe-west3.run.app/mcp
 - mariemathisen - https://recipes-group-annemarie-502037431705.europe-west3.run.app/mcp
 - hannaaks - https://recipes-group-hannaaks-502037431705.europe-west3.run.app/mcp
+- janickess - https://recipes-group-janniche-502037431705.europe-west3.run.app/mcp
 
 
 
