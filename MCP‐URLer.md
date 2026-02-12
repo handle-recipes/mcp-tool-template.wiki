@@ -8,7 +8,7 @@ Brukernavn - MCP-URL
 - hannaaks - https://recipes-group-hannaaks-502037431705.europe-west3.run.app/mcp
 - janickess - https://recipes-group-janniche-502037431705.europe-west3.run.app/mcp
 - matildevf - https://recipes-group-matilde-502037431705.europe-west3.run.app/mcp
-
+- mathildefaanes - https://recipes-group-mathildefa-502037431705.europe-west3.run.app/mcp
 
 
 Mistral:
