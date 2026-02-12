@@ -7,6 +7,7 @@ Brukernavn - MCP-URL
 - mariemathisen - https://recipes-group-annemarie-502037431705.europe-west3.run.app/mcp
 - hannaaks - https://recipes-group-hannaaks-502037431705.europe-west3.run.app/mcp
 - janickess - https://recipes-group-janniche-502037431705.europe-west3.run.app/mcp
+- matildevf - https://recipes-group-matilde-502037431705.europe-west3.run.app/mcp
 
 
 
