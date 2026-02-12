@@ -11,6 +11,7 @@ Brukernavn - MCP-URL
 - mathildefaanes - https://recipes-group-mathildefa-502037431705.europe-west3.run.app/mcp
 - Berrinj - https://recipes-group-marte-502037431705.europe-west3.run.app/mcp
 - Janniche - https://recipes-group-janniche-502037431705.europe-west3.run.app/mcp
+- aya-saad - https://recipes-group-aya-502037431705.europe-west3.run.app/mcp
 
 
 Mistral:
