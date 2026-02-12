@@ -4,6 +4,7 @@ Brukernavn - MCP-URL
 - sisselb - https://recipes-group-sisselb-502037431705.europe-west3.run.app/mcp
 - kjerstifagerholt - https://recipes-group-kjfag-502037431705.europe-west3.run.app/mcp
 - kesma - https://recipes-group-kes-502037431705.europe-west3.run.app/mcp
+- mariemathisen - https://recipes-group-annemarie-502037431705.europe-west3.run.app/mcp
 
 
 
